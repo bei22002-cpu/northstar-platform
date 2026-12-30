@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """Service for user reward systems and engagement-driven funding.
 
 Provides reward mechanisms that motivate user engagement while generating

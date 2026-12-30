@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 def classify_lead(score: float) -> str:
     """
     Classify a lead based on its numeric score.

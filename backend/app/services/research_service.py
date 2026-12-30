@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """Service for AI engine funding research mechanisms.
 
 Provides functionality for AI engines to research funding options including

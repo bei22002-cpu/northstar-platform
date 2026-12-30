@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """AI-powered business analysis service.
 
 Uses OpenAI when OPENAI_API_KEY is configured, otherwise falls back to

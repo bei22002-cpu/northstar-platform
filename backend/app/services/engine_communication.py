@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """Service for AI engine inter-communication protocol.
 
 Provides messaging between AI engines for sharing funding strategies,

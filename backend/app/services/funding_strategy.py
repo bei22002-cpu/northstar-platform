@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """Service for autonomous funding identification and token acquisition.
 
 Provides algorithms for AI engines to identify funding opportunities,

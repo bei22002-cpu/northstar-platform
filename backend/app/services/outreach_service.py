@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 from sqlalchemy.orm import Session
 from fastapi import HTTPException, status
 from typing import List

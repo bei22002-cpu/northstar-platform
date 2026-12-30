@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 def score_lead(lead_data: dict) -> float:
     """
     Score a lead on a 0–100 scale based on available data quality signals.

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """Service layer for the Cornerstone AI Agent web integration.
 
 Adapts the CLI-based Cornerstone AI Agent to work via HTTP by providing

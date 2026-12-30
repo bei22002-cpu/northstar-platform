@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 from typing import Optional
 
 from sqlalchemy.orm import Session
