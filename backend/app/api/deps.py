@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session

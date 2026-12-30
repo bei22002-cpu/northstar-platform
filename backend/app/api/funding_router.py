@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """API router for funding requests, token management, and funding analysis."""
 
 from typing import Optional

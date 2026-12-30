@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """API router for funding research and insight management."""
 
 from typing import Optional

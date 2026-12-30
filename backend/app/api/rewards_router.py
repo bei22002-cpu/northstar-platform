@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """API router for user rewards and engagement-driven funding."""
 
 from typing import Optional

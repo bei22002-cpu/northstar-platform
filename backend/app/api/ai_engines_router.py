@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """API router for AI Engine management and inter-engine communication."""
 
 from typing import Optional

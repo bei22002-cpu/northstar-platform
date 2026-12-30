@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 """API router for the Cornerstone AI Agent web interface."""
 
 from __future__ import annotations
