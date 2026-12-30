@@ -1,3 +1,4 @@
+# Copyright (c) 2026 John Beimfohr. All rights reserved.
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
