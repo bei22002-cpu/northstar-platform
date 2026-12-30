@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 import React, { useEffect, useRef, useState } from 'react';
 import {
   sendAgentMessage,

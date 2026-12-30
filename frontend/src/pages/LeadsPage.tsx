@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 import React, { useEffect, useState } from 'react';
 import { getLeads, createLead, deleteLead, Lead, LeadCreate } from '../services/api';
 

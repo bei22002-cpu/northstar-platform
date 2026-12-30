@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 import React, { useState } from 'react';
 import { useAuth } from '../hooks/useAuth';
 

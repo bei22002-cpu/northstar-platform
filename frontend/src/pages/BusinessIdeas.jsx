@@ -1,3 +1,4 @@
+// Copyright (c) 2026 John Beimfohr. All rights reserved.
 import { useEffect, useState } from "react";
 import { api } from "../lib/api.js";
 
